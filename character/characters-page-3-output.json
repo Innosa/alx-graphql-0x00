@@ -1,0 +1,27 @@
+{
+  "data": {
+    "characters": {
+      "results": [
+        {
+          "id": "41",
+          "name": "Atomic Betty",
+          "status": "Alive",
+          "image": "https://rickandmortyapi.com/api/character/avatar/41.jpeg"
+        },
+        {
+          "id": "42",
+          "name": "Baby Legs",
+          "status": "Alive",
+          "image": "https://rickandmortyapi.com/api/character/avatar/42.jpeg"
+        },
+        {
+          "id": "43",
+          "name": "Bearded Lady",
+          "status": "Alive",
+          "image": "https://rickandmortyapi.com/api/character/avatar/43.jpeg"
+        }
+
+      ]
+    }
+  }
+}
